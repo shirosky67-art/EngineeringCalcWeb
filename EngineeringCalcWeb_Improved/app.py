@@ -364,3 +364,4 @@ def forbidden(e):return render_template("error.html",code=403,message="Admin э�
 @app.errorhandler(404)
 def notfound(e):return render_template("error.html",code=404,message="Хуудас олдсонгүй."),404
 if __name__=="__main__":app.run(debug=True)
+
