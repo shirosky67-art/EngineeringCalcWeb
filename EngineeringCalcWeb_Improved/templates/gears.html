@@ -1,0 +1,3 @@
+{% extends "base.html" %}{% block content %}<section class="hero compact"><div class="eyebrow">MECHANICAL DESIGN</div><h1>Араа дамжуулалтын тооцоолуур</h1><p>Төрлөө сонгоод параметрүүдээ оруулна. Үр дүн нь анхан шатны геометрийн тооцоо болно.</p></section><div class="grid gear-grid">
+{% for item in items %}<a class="card gear-card" href="/calculator/{{item.id}}"><div class="tag">GEAR CALCULATOR {{loop.index}}</div><h2>{{item.title}}</h2><p>{{(item.content|fromjson).get('description','')}}</p><span class="link">Тооцоолох →</span></a>{% endfor %}
+</div><div class="panel notice"><b>Анхааруулга:</b> Эдгээр нь суралцах зориулалтын үндсэн тооцоолол. Үйлдвэрлэлийн зураг, бат бөх чанар, стандартын сонголтод нэмэлт инженерийн шалгалт шаардлагатай.</div>{% endblock %}

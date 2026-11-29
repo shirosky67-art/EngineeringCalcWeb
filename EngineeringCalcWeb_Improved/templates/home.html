@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% block content %}
+<section class="hero"><div class="eyebrow">ENGINEERING TOOLS</div><h1>Инженерийн тооцоолол</h1><p>Тооцоолуур, томьёо, лавлах, сорил — нэг дор.</p><div class="actions"><a class="btn" href="/formulas">Томьёо үзэх</a><a class="btn ghost" href="/upload-solve">Зургаар бодлого</a></div></section>
+<section class="panel gear-feature"><div><div class="tag">5 ТӨРЛИЙН АРАА</div><h2>Араа дамжуулалтын тооцоолуур</h2><p>Могой, шулуун шүдтэй, ташуу шүдтэй, конус болон рак арааны тусгай тооцоолуур.</p><a class="btn" href="/gears">Арааны тооцоолуур нээх →</a></div></section>
+<h2>Бусад тооцоолуур</h2><div class="grid">{% for item in calculators %}{% if (item.content|fromjson).get('type') not in ['gear','gear_spur','gear_helical','gear_bevel','gear_worm','gear_rack'] %}<a class="card" href="/calculator/{{item.id}}"><div class="tag">CALCULATOR</div><h3>{{item.title}}</h3><p>{{(item.content|fromjson).get('description','')}}</p><span class="link">Нээх →</span></a>{% endif %}{% endfor %}</div>
+{% endblock %}

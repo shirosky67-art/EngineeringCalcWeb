@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block content %}<h1>{{'Нийт бодолтын түүх' if admin else 'Миний түүх'}}</h1>{% for r in rows %}<div class="panel"><div class="meta">{{r.username}} · {{r.created}} · {{r.filename or '—'}}</div><p>{{r.prompt}}</p><pre>{{r.result}}</pre></div>{% else %}<p>Түүх хоосон байна.</p>{% endfor %}{% endblock %}
